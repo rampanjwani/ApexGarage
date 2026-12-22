@@ -1,0 +1,22 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+
+# Only the current model's prepared assets and documentation are published.
+/models/*
+!/models/Bel Air/
+/models/Bel Air/*
+!/models/Bel Air/*.md
+/site-archive/
+.bench/
+!/models/Bel Air/Bel-Air.glb
+!/models/Bel Air/BLENDSWAP_LICENSE.txt
+!/models/Bel Air/launch-profile.png
+!/models/Bel Air/Bel-Air-*.csv
+/public/bel-air/
+/app/bel-air-assets.json
+!/models/Bel Air/studio_small_08_1k.hdr
+/app/*-assets.json

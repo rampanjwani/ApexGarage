@@ -1,0 +1,4 @@
+"Tier","Browser viewport","GLB SHA256","Total triangles","Source index triangles","Original zero-area","New zero-area","Maximum position component error (m)","Maximum normal component error","Lens map","Tire map","Service markers"
+"light","390x844","3434913da4528eab355002f44980d76e39904aa6a9a2c7042c0eef1ca85bc87b","74844","55372","1","0","0","0.003509632776271532","256x256","256x256","9"
+"balanced","1024x768","7a6efe737538c15c51abde24f1cc5c940c2bf70d5e26f48839d41402e4212608","74844","55372","1","0","0","0.0004438345746321515","384x384","384x384","9"
+"high","1440x840","97f77768eda54673e671d912847b6bfe9bb2dbbf37115ac21fc165d2d2203420","74844","55372","1","0","0","0","512x512","512x512","9"

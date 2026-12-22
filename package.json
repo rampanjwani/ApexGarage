@@ -1,0 +1,36 @@
+{
+  "name": "apex-47-garage",
+  "private": true,
+  "scripts": {
+    "assets": "node tools/prepare-bel-air.mjs && node tools/prepare-notices.mjs",
+    "predev": "npm run assets",
+    "prebuild": "npm run assets",
+    "bench": "node tools/benchmark-bel-air.mjs",
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "0.180.0",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "0.180.0",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "meshoptimizer": "0.22.0",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}
